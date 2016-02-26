@@ -1,6 +1,4 @@
-# Haptic Feedback Project Proposal!
-
-## Here are some details about the project  
+# Haptic Feedback Project Proposal!  
 
 **Input:** Flex Sensor  
 **Output:** Vibration Motor  
