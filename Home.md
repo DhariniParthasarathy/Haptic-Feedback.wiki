@@ -1,6 +1,6 @@
 # Haptic Feedback Project Proposal!
 
-Here are some details about the project.
+Here are some details about the project.  
 **Input:** Flex Sensor  
 **Output:** Vibration Motor  
 **Micro-controller:** Arduino Uno  
