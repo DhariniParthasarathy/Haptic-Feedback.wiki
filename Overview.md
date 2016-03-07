@@ -1,5 +1,6 @@
 # Haptic Feedback  
 ECE 387 Midterm
+
 Miami University, Spring 2016
 
 # Overview
