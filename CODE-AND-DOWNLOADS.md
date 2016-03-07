@@ -1,3 +1,5 @@
+# Code
+
 Given below is the code used for this project:
 
     #include <Wire.h>
@@ -26,15 +28,15 @@ Given below is the code used for this project:
     void loop()
     {
   
-      value = analogRead(flexPin);         //Read and save analog value from potentiometer
-      Serial.println(value);               //Print value
+      value = analogRead(flexPin);          //Read and save analog value from potentiometer
+      Serial.println(value);                //Print value
 
       if (value > 650)
       {
         // set the effect to play
-        drv.setWaveform(0, 84);            // play effect 84 
-        drv.setWaveform(1, 1);             // play effect 1
-        drv.setWaveform(2,0);              // end waveform  
+        drv.setWaveform(0, 84);             // play effect 84 
+        drv.setWaveform(1, 1);              // play effect 1
+        drv.setWaveform(2,0);               // end waveform  
 
         drv.go();
         delay(500);
@@ -42,15 +44,35 @@ Given below is the code used for this project:
 
       else if (value < 500)
       {
-        drv.setWaveform(0, 1);             // play effect
+        drv.setWaveform(0, 1);              // play effect
 
         drv.go();
       }
 
       else 
       {
-        drv.setWaveform(0, 0);            // end all waveforms
+        drv.setWaveform(0, 0);              // end all waveforms
 
         drv.go();
       }
     }
+
+
+# Downloads
+
+You will need to download the Adafruit DRV2605 Library for this project to work. Given below is the link to do so directly:
+
+[Adafruit DRV2605 Library](https://github.com/adafruit/Adafruit_DRV2605_Library/archive/master.zip)
+
+After it is downloaded, rename the uncompressed folder Adafruit_DRV2605 and check that the Adafruit_DRV2605 folder contains Adafruit_DRV2605.cpp and Adafruit_DRV2605.h
+
+Place the Adafruit_DRV2605 library folder in your arduinosketchfolder/libraries/ folder. 
+You may need to create the libraries subfolder if its your first library. Restart the IDE.
+
+# Datasheets
+
+Given below is link to data sheets for the flex sensors and the DRV2605 Motor Driver:
+
+[DRV2605 Data Sheet](https://www.adafruit.com/datasheets/DRV2605.pdf)
+
+[Flex Sensor Data Sheet](https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf)
