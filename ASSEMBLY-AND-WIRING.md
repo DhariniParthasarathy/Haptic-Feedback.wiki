@@ -4,20 +4,21 @@ Given below are the steps to assemble this circuit:
 **FLEX SENSOR ASSEMBLY**
 *******
 
-1. SOLDER
+1. SOLDER  
 
-   Solder jumper wires to the flex sensor to make connections to the breadboard easier.  | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.41.png)   
-|---|---|
+
+   Solder jumper wires to the flex sensor to make connections to the breadboard easier.   ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.41.png)   
+
                                                                                                                                                 
-2. ATTACH THE FLEX SENSOR
+2. ATTACH THE FLEX SENSOR 
 
-   Attach the other ends of the jumper wires to the breadboard. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.47.png)
-|---|---|
+   Attach the other ends of the jumper wires to the breadboard.                           ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.47.png)
+
 
 3. ATTACH THE RESISTOR
 
-   Since the Flex sensor is a variable resistor, it does not matter which side is connected to the resistor. In this project, I have connected the thick strip to the resistor. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.55.png)
-|---|---|
+   Since the Flex sensor is a variable resistor, it does not matter which side is connected to the resistor. In this project, I have connected the thick strip to the resistor.  ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.55.png)
+
 
 ********
 **DRV2605 MOTOR DRIVER ASSEMBLY**
@@ -25,28 +26,28 @@ Given below are the steps to assemble this circuit:
 
 4. PREPARE THE HEADER STRIP
 
-   Cut the header strip to the length required and insert it into the breadboard with the long pins down. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.03.png)
-|---|---|
+   Cut the header strip to the length required and insert it into the breadboard with the long pins down.  ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.03.png)
+
 
 5. PLACE THE BREAKOUT BOARD
 
-   Place the DRV 2605 over the header strip so that the short pins poke through the holes. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.10.png)
-|---|---|
+   Place the DRV 2605 over the header strip so that the short pins poke through the holes.  ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.10.png)
+
 
 6. SOLDER
 
-   Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first. | ![](https://github.com/DhariniParthasarathy/Haptic-Feedback/raw/master/Screenshot.2016-03-07.17.19.10.png)
-|---|---|
+   Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.  ![](https://github.com/DhariniParthasarathy/Haptic-Feedback/raw/master/Screenshot.2016-03-07.17.19.10.png)
+
 
 7. ATTACH THE MOTOR
 
-   Attach the motor directly into the Motor+ and Motor- pads. To do this, slip the wires into the holes in the middle of the pads. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.27.png)
-|---|---|
+   Attach the motor directly into the Motor+ and Motor- pads. To do this, slip the wires into the holes in the middle of the pads.  ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.27.png)
+
 
 8. SOLDER
 
-   Solder the wires in place. | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.33.png)
-|---|---|
+   Solder the wires in place.  ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.33.png)
+
 
 ***********
 **WIRING**
