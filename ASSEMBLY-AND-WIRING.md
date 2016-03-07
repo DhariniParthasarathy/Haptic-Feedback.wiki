@@ -1,7 +1,7 @@
-# Given below are the steps to assemble this circuit:
+Given below are the steps to assemble this circuit:
 
 ********
-FLEX SENSOR ASSEMBLY
+**FLEX SENSOR ASSEMBLY**
 *******
 
 1. SOLDER 
@@ -17,7 +17,7 @@ FLEX SENSOR ASSEMBLY
    Since the Flex sensor is a variable resistor, it does not matter which side is connected to the resistor. In this project, I have connected the thick strip to the resistor.
 
 ********
-DRV2605 MOTOR DRIVER ASSEMBLY
+**DRV2605 MOTOR DRIVER ASSEMBLY**
 ********
 
 1. PREPARE THE HEADER STRIP
@@ -41,7 +41,7 @@ DRV2605 MOTOR DRIVER ASSEMBLY
    Solder the wires in place.
 
 ***********
-WIRING
+**WIRING**
 ***********
 
 1.   Connect the 5V to one end of the breadboard to create a common 5V source.
@@ -63,7 +63,7 @@ WIRING
 9.   Connect the SDA pin to Analog pin A4.
 
 *********
-YOU’RE DONE!
+**YOU’RE DONE!**
 *********
 
 Check that all the connections are secure before moving on.
