@@ -20,23 +20,23 @@ Given below are the steps to assemble this circuit:
 **DRV2605 MOTOR DRIVER ASSEMBLY**
 ********
 
-1. PREPARE THE HEADER STRIP
+4. PREPARE THE HEADER STRIP
 
    Cut the header strip to the length required and insert it into the breadboard with the long pins down.
 
-2. PLACE THE BREAKOUT BOARD
+5. PLACE THE BREAKOUT BOARD
 
    Place the DRV 2605 over the header strip so that the short pins poke through the holes.
 
-3. SOLDER
+6. SOLDER
 
    Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.
 
-4. ATTACH THE MOTOR
+7. ATTACH THE MOTOR
 
    Attach the motor directly into the Motor+ and Motor- pads. To do this, slip the wires into the holes in the middle of the pads.
 
-5. SOLDER
+8. SOLDER
 
    Solder the wires in place.
 
@@ -44,23 +44,23 @@ Given below are the steps to assemble this circuit:
 **WIRING**
 ***********
 
-1.   Connect the 5V to one end of the breadboard to create a common 5V source.
+1. Connect the 5V to one end of the breadboard to create a common 5V source.
 
-2.   Connect a GND pin next to the 5V to create a common GND.
+2. Connect a GND pin next to the 5V to create a common GND.
 
-3.   Connect the thin side of the flex sensor to GND.
+3. Connect the thin side of the flex sensor to GND.
 
-4.   Connect the thick side (the one that is already connected to the resistor) to Analog pin A0.
+4. Connect the thick side (the one that is already connected to the resistor) to Analog pin A0.
 
-5.   Connect the other end of the resistor to 5V.
+5. Connect the other end of the resistor to 5V.
 
-6.   Connect Vin in the DRV2605 to 5V.
+6. Connect Vin in the DRV2605 to 5V.
 
-7.   Connect GND in the DRV2605 to the common GND.
+7. Connect GND in the DRV2605 to the common GND.
 
-8.   Connect the SCL pin to Analog pin A5.
+8. Connect the SCL pin to Analog pin A5.
 
-9.   Connect the SDA pin to Analog pin A4.
+9. Connect the SDA pin to Analog pin A4.
 
 *********
 **YOU’RE DONE!**
