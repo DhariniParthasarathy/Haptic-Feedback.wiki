@@ -1,13 +1,31 @@
+Here is an overview of the different components of the project:  
+
 **Input:** Flex Sensor  
 **Output:** Vibration Motor  
 **Chip:** DRV2605L Haptic Motor Controller  
 **Micro-controller:** Arduino Uno  
 
-# Overview 
+# Materials
+
+Here is everything we need for this project:
+
+1. Flex Sensor  
+2. 10K Resistor  
+3. DRV2605 Motor Driver  
+4. Vibration Motor  
+5. Arduino Uno  
+6. Breadboard 
+7. Wires
 
 ## Flex Sensor
 
 A flex sensor uses carbon on a strip of plastic to act like a variable resistor. The resistance changes by flexing the component. The sensor bends in one direction, the more it bends, the higher the resistance gets. For this project, I am bending it in both directions, and have assigned different outputs for each direction.
+
+## Vibration Motor
+
+This tiny motor is perfect for near-silent, but most importantly, haptic indicators. With a 2-3.6V operating range, these units shake crazily at 3V. Once anchored to a PCB or within a pocket, the unit vibrates softly but noticeably. This high quality unit comes with a 3M adhesive backing and reinforced connection wires. This unit is perfect for our purposes with the gloves. The feedback is not too sudden, loud, or excessive. It vibrates softly, but noticeably, and can give appropriate feedback from our mouse.
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2015%20Vibration%20Motor.png)
 
 ## DRV2605 Haptic Motor Driver
 
@@ -32,18 +50,12 @@ SDA - I2C data pin, connect to your microcontrollers I2C data line. This pin can
 **Other!** 
  
 IN/TRIG - This is a general purpose pin that can be used for a couple different uses. One use is to read analog audio in to control the audio-to-haptic code. Another use is to 'trigger' the effects to go rather than sending a I2C command.
+  
+## Arduino Uno
 
-# Materials
+The Uno is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
 
-Here is everything we need for this project:
-
-1. Flex Sensor  
-2. 10K Resistor  
-3. DRV2605 Motor Driver  
-4. Vibration Motor  
-5. Arduino Uno  
-6. Breadboard 
-7. Wires  
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2016%20Arduino%20Uno.png)
 
 And here is the Bill of Materials:
 
