@@ -60,6 +60,9 @@ Given below are the steps to assemble and wire this circuit:
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%208%20Soldering%20the%20motor.png)
 
+The motor driver part of the circuit should look like this:
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2010%20Final%20ciruit%202.png)
 
 # Wiring
 
@@ -84,3 +87,5 @@ Given below are the steps to assemble and wire this circuit:
 # YOU’RE DONE!
 
 Check that all the connections are secure before moving on.
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%209%20Final%20circuit%201.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2011%20Final%20circuit%203.png)
