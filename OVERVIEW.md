@@ -7,7 +7,22 @@
 
 A flex sensor uses carbon on a strip of plastic to act like a variable resistor. The resistance changes by flexing the component. The sensor bends in one direction, the more it bends, the higher the resistance gets. 
 
-The DRV2605L is a motor driver specifically designed to control haptic motors, such as vibration motors. This driver has the ability to have various effects when driving a vibrator motor. For example, ramping the vibration level up and down, 'click' effects, different buzzer levels, or even having the vibration follow a musical/audio input. 
+The DRV2605L is a motor driver specifically designed to control haptic motors, such as vibration motors. This driver has the ability to have various effects when driving a vibrator motor. For example, ramping the vibration level up and down, 'click' effects, different buzzer levels, or even having the vibration follow a musical/audio input.  
 
-![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2012%20DRV2605%201.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2013%20DRV2605%202.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2014%20DRV%202605%203.png)
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2013%20DRV2605%202.png) 
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2014%20DRV%202605%203.png)
  
+**Power Pins:**
+
+The motor driver/controller on the breakout requires 3-5V power. You can use either, whichever logic level you use on your embedded processor.
+
+Vin - To power the board, give it the same power as the logic level of your microcontroller - e.g. for a 5V micro like Arduino, use 5V  
+GND - common ground for power and logic
+
+I2C Pins  
+SCL - I2C clock pin, connect to your microcontrollers I2C clock line. This pin can be used with 3V or 5V logic, and there's a 10K pullup on this pin.  
+SDA - I2C data pin, connect to your microcontrollers I2C data line. This pin can be used with 3V or 5V logic, and there's a 10K pullup on this pin.  
+
+Other!  
+IN/TRIG - This is a general purpose pin that can be used for a couple different uses. One use is to read analog audio in to control the audio-to-haptic code. Another use is to 'trigger' the effects to go rather than sending a I2C command.
