@@ -2,7 +2,7 @@ Given below are the steps to assemble and wire this circuit:
 
 # Flex Sensor Assembly
 
-* **SOLDER**    
+* **SOLDER THE FLEX SENSOR**    
 
    Solder jumper wires to the flex sensor to make connections to the breadboard easier.
 
@@ -40,7 +40,7 @@ Given below are the steps to assemble and wire this circuit:
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%205%20Attaching%20the%20driver.png)
 
 
-* **SOLDER**
+* **SOLDER THE MOTOR DRIVER**
 
    Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.  
 
@@ -54,7 +54,7 @@ Given below are the steps to assemble and wire this circuit:
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%207%20Attaching%20the%20motor.png)
 
 
-* **SOLDER**
+* **SOLDER THE MOTOR**
 
    Solder the wires in place.  
 
@@ -87,4 +87,4 @@ Check that all the connections are secure before moving on.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%209%20Final%20circuit%201.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2010%20Final%20ciruit%202.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2011%20Final%20circuit%203.png)
 
-[NEXTL Code and Downloads](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
+[NEXT: Code and Downloads](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
