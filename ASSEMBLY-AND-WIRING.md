@@ -45,7 +45,7 @@ Given below are the steps to assemble and wire this circuit:
 
    Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.  
 
-![](https://github.com/DhariniParthasarathy/Haptic-Feedback/raw/master/Screenshot.2016-03-07.17.19.10.png)
+![]https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%208%20Soldering%20the%20motor.png
 
 
 * **ATTACH THE MOTOR**
