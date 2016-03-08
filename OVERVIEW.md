@@ -42,4 +42,17 @@ Here is everything we need for this project:
 3. DRV2605 Motor Driver  
 4. Vibration Motor  
 5. Arduino Uno  
-6. Wires  
+6. Breadboard 
+7. Wires  
+
+And here is the Bill of Materials:
+
+Item | Quantity | Cost
+|---|---|---|
+Flex Sensor | 1 | $7.96
+10K Resistor | 1 | $0.05
+DRV2605 Motor Driver | 1 | $7.95
+Vibration Motor | 1 | $4.95
+Arduino Uno | 1 | $29.95
+Breadboard | 1 | $4.95
+Wires | Several | ~$4.95
