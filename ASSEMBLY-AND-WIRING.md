@@ -87,5 +87,5 @@ Check that all the connections are secure before moving on.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%209%20Final%20circuit%201.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2010%20Final%20ciruit%202.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2011%20Final%20circuit%203.png)
 
-[PREVIOUS: Materials and Description](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/MATERIALS-AND-DESCRIPTION)
+[PREVIOUS: Materials and Description](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/MATERIALS-AND-DESCRIPTION)   
 [NEXT: Code and Downloads](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
