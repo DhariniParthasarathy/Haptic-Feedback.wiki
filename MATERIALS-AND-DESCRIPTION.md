@@ -10,7 +10,7 @@ Here is everything we need for this project:
 6. Breadboard 
 7. Wires
 
-# Overview
+# Description
 
 And here is an overview of the different components of the project:  
 
