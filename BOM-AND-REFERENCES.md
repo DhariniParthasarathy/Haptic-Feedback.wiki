@@ -20,4 +20,6 @@ Wires | Several | ~$4.95
 * [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [GitHub Help](https://help.github.com/articles/about-github-wikis/)
 
+[PREVIOUS: Code and Downloads](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
+
 [BACK TO HOME](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki)
