@@ -9,3 +9,5 @@ My part in the project relates to feedback, and in particular, haptic feedback. 
 For this midterm project, I am working with one flex sensor as the input. I will model different outputs using the vibration motor and the haptic motor controller. In particular, I have coded a clicking effect that will output when the flex sensor is bent in one direction. When it is bent in the other direction, the output will be a continuous buzz.
 
 I chose to do this for my midterm so that I will be able to assemble the haptic feedback component into the group project with fewer debugging issues.
+
+[NEXT: Materials and Description](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/MATERIALS-AND-DESCRIPTION)
