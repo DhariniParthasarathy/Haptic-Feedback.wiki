@@ -19,3 +19,5 @@ Wires | Several | ~$4.95
 * [Vibration Motor](https://www.sparkfun.com/products/8449)
 * [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [GitHub Help](https://help.github.com/articles/about-github-wikis/)
+
+[BACK TO HOME](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki)
