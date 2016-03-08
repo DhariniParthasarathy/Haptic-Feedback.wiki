@@ -1,4 +1,4 @@
-# Welcome to the Haptic-Feedback wiki!
+# Welcome to the HAPTIC FEEDBACK wiki!
 
 # Overview
 
