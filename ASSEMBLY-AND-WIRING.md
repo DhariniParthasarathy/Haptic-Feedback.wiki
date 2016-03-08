@@ -37,14 +37,14 @@ Given below are the steps to assemble and wire this circuit:
 
    Place the DRV 2605 over the header strip so that the short pins poke through the holes.  
 
-![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.10.png)
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%205%20Attaching%20the%20driver.png)
 
 
 * **SOLDER**
 
    Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.  
 
-![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%205%20Attaching%20the%20driver.png)
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%206%20Soldering%20the%20driver.png)
 
 
 * **ATTACH THE MOTOR**
