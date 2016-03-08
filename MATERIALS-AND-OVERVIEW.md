@@ -10,6 +10,8 @@ Here is everything we need for this project:
 6. Breadboard 
 7. Wires
 
+# Overview
+
 And here is an overview of the different components of the project:  
 
 **Input:** Flex Sensor  
