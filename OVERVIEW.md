@@ -1,6 +1,7 @@
 **Input:** Flex Sensor  
 **Output:** Vibration Motor  
 **Chip:** DRV2605L Haptic Motor Controller
+
 **Micro-controller:** Arduino Uno  
 
 **Description:** 
