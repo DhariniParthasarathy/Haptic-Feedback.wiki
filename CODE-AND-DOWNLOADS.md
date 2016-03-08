@@ -77,6 +77,6 @@ Given below is link to data sheets for the flex sensors and the DRV2605 Motor Dr
 
 [Flex Sensor Data Sheet](https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf)
 
-
+[PREVIOUS: Assembly and Wiring](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING)
 
 [NEXT: Bill Of Materials and References](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/BOM-AND-REFERENCES)
