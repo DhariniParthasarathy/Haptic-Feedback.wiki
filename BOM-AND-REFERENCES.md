@@ -1,0 +1,19 @@
+# Bill of Materials
+
+And here is the Bill of Materials:
+
+Item | Quantity | Cost
+|---|---|---|
+Flex Sensor | 1 | $7.96
+10K Resistor | 1 | $0.05
+DRV2605 | 1 | $7.95
+Vibration Motors | 1 | $4.95
+Arduino Un0 | 1 | $29.95
+Breadboard | 1 | $4.95
+Wires | Several | ~$4.95
+
+# References
+
+* [DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)
+* [Flex Sensor](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-9-using-a-flex-sensor)
+* [Vibration Motor](https://www.sparkfun.com/products/8449)
