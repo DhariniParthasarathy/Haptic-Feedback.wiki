@@ -1,4 +1,4 @@
-**Given below are the steps to assemble and wire this circuit:**
+Given below are the steps to assemble and wire this circuit:
 
 # Flex Sensor Assembly
 
