@@ -1,9 +1,6 @@
 Given below are the steps to assemble this circuit:
 
-
-********
-**FLEX SENSOR ASSEMBLY**
-*******
+# Flex Sensor Assembly
 
 * SOLDER    
 
@@ -26,9 +23,9 @@ Given below are the steps to assemble this circuit:
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.55.png)
 
 
-********
-**DRV2605 MOTOR DRIVER ASSEMBLY**
-********
+
+# DRV2605 Motor Driver Assembly
+
 
 * PREPARE THE HEADER STRIP
 
@@ -65,9 +62,7 @@ Given below are the steps to assemble this circuit:
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.33.png)
 
 
-***********
-**WIRING**
-***********
+Wiring
 
 * Connect the 5V to one end of the breadboard to create a common 5V source.
 
@@ -87,8 +82,6 @@ Given below are the steps to assemble this circuit:
 
 * Connect the SDA pin to Analog pin A4.
 
-*********
-**YOU’RE DONE!**
-*********
+# YOU’RE DONE!
 
 Check that all the connections are secure before moving on.
