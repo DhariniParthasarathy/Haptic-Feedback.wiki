@@ -17,3 +17,5 @@ Wires | Several | ~$4.95
 * [DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)
 * [Flex Sensor](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-9-using-a-flex-sensor)
 * [Vibration Motor](https://www.sparkfun.com/products/8449)
+* [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
+* [GitHub Help](https://help.github.com/articles/about-github-wikis/)
