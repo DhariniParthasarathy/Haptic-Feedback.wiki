@@ -44,11 +44,13 @@ The DRV2605L is a motor driver specifically designed to control haptic motors, s
 The motor driver/controller on the breakout requires 3-5V power. You can use either, whichever logic level you use on your embedded processor.
 
 Vin - To power the board, give it the same power as the logic level of your microcontroller - e.g. for a 5V micro like Arduino, use 5V  
+
 GND - common ground for power and logic
 
 **I2C Pins**  
 
 SCL - I2C clock pin, connect to your microcontrollers I2C clock line. This pin can be used with 3V or 5V logic, and there's a 10K pullup on this pin.  
+
 SDA - I2C data pin, connect to your microcontrollers I2C data line. This pin can be used with 3V or 5V logic, and there's a 10K pullup on this pin.  
 
 **Other!** 
