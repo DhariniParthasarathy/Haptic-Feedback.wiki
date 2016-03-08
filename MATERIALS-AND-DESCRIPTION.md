@@ -64,4 +64,5 @@ The Uno is a microcontroller board based on the ATmega328P. It has 14 digital in
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2016%20Arduino%20Uno.png)
 
 [PREVIOUS: Home](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki)  
+
 [NEXT: Assembly and Wiring](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING)
