@@ -2,21 +2,21 @@ Given below are the steps to assemble this circuit:
 
 # Flex Sensor Assembly
 
-* SOLDER    
+* **SOLDER**    
 
    Solder jumper wires to the flex sensor to make connections to the breadboard easier.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.41.png)   
 
                                                                                                                                                 
-* ATTACH THE FLEX SENSOR
+* **ATTACH THE FLEX SENSOR**
 
    Attach the other ends of the jumper wires to the breadboard.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.18.47.png)
 
 
-* ATTACH THE RESISTOR
+* **ATTACH THE RESISTOR**
 
    Since the Flex sensor is a variable resistor, it does not matter which side is connected to the resistor. In this project, I have connected the thick strip to the resistor. 
 
@@ -27,42 +27,42 @@ Given below are the steps to assemble this circuit:
 # DRV2605 Motor Driver Assembly
 
 
-* PREPARE THE HEADER STRIP
+* **PREPARE THE HEADER STRIP**
 
    Cut the header strip to the length required and insert it into the breadboard with the long pins down.  
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.03.png)
 
 
-* PLACE THE BREAKOUT BOARD
+* **PLACE THE BREAKOUT BOARD**
 
    Place the DRV 2605 over the header strip so that the short pins poke through the holes.  
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.10.png)
 
 
-* SOLDER
+* **SOLDER**
 
    Solder all the pins for more reliable contact. Be sure to solder the longer Power/Data pin first.  
 
 ![](https://github.com/DhariniParthasarathy/Haptic-Feedback/raw/master/Screenshot.2016-03-07.17.19.10.png)
 
 
-* ATTACH THE MOTOR
+* **ATTACH THE MOTOR**
 
    Attach the motor directly into the Motor+ and Motor- pads. To do this, slip the wires into the holes in the middle of the pads.  
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.27.png)
 
 
-* SOLDER
+* **SOLDER**
 
    Solder the wires in place.  
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Screenshot.2016-03-07.17.19.33.png)
 
 
-Wiring
+# Wiring
 
 * Connect the 5V to one end of the breadboard to create a common 5V source.
 
