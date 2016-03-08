@@ -1,4 +1,4 @@
-Welcome to the Haptic Feedback Homepage!
+# Overview
 
 The Haptic Feedback project is one portion of a group project that I am working on. We call it the 'Glove-Controlled Mouse.' Here is an excerpt from our project description:
 
