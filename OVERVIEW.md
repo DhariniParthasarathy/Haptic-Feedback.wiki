@@ -1,10 +1,3 @@
-Here is an overview of the different components of the project:  
-
-**Input:** Flex Sensor  
-**Output:** Vibration Motor  
-**Chip:** DRV2605L Haptic Motor Controller  
-**Micro-controller:** Arduino Uno  
-
 # Materials
 
 Here is everything we need for this project:
@@ -16,6 +9,13 @@ Here is everything we need for this project:
 5. Arduino Uno  
 6. Breadboard 
 7. Wires
+
+And here is an overview of the different components of the project:  
+
+**Input:** Flex Sensor  
+**Output:** Vibration Motor  
+**Chip:** DRV2605L Haptic Motor Controller  
+**Micro-controller:** Arduino Uno 
 
 ## Flex Sensor
 
@@ -56,15 +56,3 @@ IN/TRIG - This is a general purpose pin that can be used for a couple different 
 The Uno is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2016%20Arduino%20Uno.png)
-
-And here is the Bill of Materials:
-
-Item | Quantity | Cost
-|---|---|---|
-Flex Sensor | 1 | $7.96
-10K Resistor | 1 | $0.05
-DRV2605 Motor Driver | 1 | $7.95
-Vibration Motor | 1 | $4.95
-Arduino Uno | 1 | $29.95
-Breadboard | 1 | $4.95
-Wires | Several | ~$4.95
