@@ -4,4 +4,4 @@ Here is a video demonstrating this project:
 
 ### [NEXT: BILL OF MATERIALS AND REFERENCES](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/BOM-AND-REFERENCES)
 
-### [PREVIOUS: CODE AND DOWNLOADS](//Link to Code and Downloads)
+### [PREVIOUS: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
