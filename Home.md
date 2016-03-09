@@ -1,5 +1,7 @@
 # Welcome to the HAPTIC FEEDBACK wiki!
 
+Created by Dharini Parthasarathy
+
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2012%20DRV2605%201.png)
 
 # Overview
