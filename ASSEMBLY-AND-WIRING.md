@@ -63,13 +63,13 @@ Given below are the steps to assemble and wire this circuit:
 
 # Wiring
 
-* Connect the 5V to one end of the breadboard to create a common 5V source.
+* Connect the 5V pin in the Arduino to one end of the breadboard to create a common 5V source.
 
-* Connect a GND pin next to the 5V to create a common GND.
+* Connect a GND pin in the Arduino next to the 5V to create a common GND.
 
 * Connect the thin side of the flex sensor to GND.
 
-* Connect the thick side (the one that is already connected to the resistor) to Analog pin A0.
+* Connect the thick side of the flex sensor (the one that is already connected to the resistor) to Analog pin A0.
 
 * Connect the other end of the resistor to 5V.
 
@@ -77,9 +77,9 @@ Given below are the steps to assemble and wire this circuit:
 
 * Connect GND in the DRV2605 to the common GND.
 
-* Connect the SCL pin to Analog pin A5.
+* Connect the SCL pin in the DRV2605 to Analog pin A5.
 
-* Connect the SDA pin to Analog pin A4.
+* Connect the SDA pin in the DRV2605 to Analog pin A4.
 
 # YOU’RE DONE!
 
