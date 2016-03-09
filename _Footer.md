@@ -1,1 +1,1 @@
-HAPTIC FEEDBACK WIKI - ECE 387 - Dharini Parthasarathy
+HAPTIC FEEDBACK WIKI - ECE 387 Miami University - Dharini Parthasarathy
