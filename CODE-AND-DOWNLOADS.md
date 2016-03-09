@@ -79,6 +79,6 @@ Given below is link to data sheets for the flex sensors and the DRV2605 Motor Dr
 
 Please refer to these data sheets for further applications.
 
-### [NEXT: BILL OF MATERIALS AND REFERENCES](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/BOM-AND-REFERENCES)
+### [NEXT: VIDEO](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/VIDEO)
 
 ### [PREVIOUS: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING)
