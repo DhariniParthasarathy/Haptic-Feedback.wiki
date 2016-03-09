@@ -1,5 +1,7 @@
 # Welcome to the HAPTIC FEEDBACK wiki!
 
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2012%20DRV2605%201.png)
+
 # Overview
 
 The Haptic Feedback project is one portion of a group project that I am working on. We call it the 'Glove-Controlled Mouse.' Here is an excerpt from our project description:
