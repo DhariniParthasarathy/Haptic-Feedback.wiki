@@ -16,7 +16,7 @@ For this midterm project, I am working with one flex sensor as the input. I will
 
 I chose to do this for my midterm so that I will be able to assemble the haptic feedback component into the group project with fewer debugging issues.
 
-
+## Contents
 
 * [Materials and Description](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/MATERIALS-AND-DESCRIPTION)  
 * [Assembly and Wiring](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING)  
