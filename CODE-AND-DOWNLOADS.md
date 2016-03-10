@@ -67,7 +67,7 @@ You will need to download the Adafruit DRV2605 Library for this project to work.
 
 [Adafruit DRV2605 Library](https://github.com/adafruit/Adafruit_DRV2605_Library/archive/master.zip)
 
-You can also visit the GitHub repository given **[here](https://github.com/adafruit/Adafruit_DRV2605_Library)** to download from there.
+You can also visit the GitHub repository given **<a href="https://github.com/adafruit/Adafruit_DRV2605_Library" target="_blank">here</a>** to download from there.
 
 After it is downloaded, rename the uncompressed folder Adafruit_DRV2605 and check that the Adafruit_DRV2605 folder contains Adafruit_DRV2605.cpp and Adafruit_DRV2605.h
 
