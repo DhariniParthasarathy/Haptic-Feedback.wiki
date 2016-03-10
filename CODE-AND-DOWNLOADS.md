@@ -61,6 +61,10 @@ Here is a link to the code as well:
 
 <a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/blob/master/CODE.ino" target="_blank">CODE HERE</a>
 
+Here is the Code Base. Here, the first file, 'Code' is the code I used for my project, and the other two files starting with 'CodeBase' are the code bases that I used for my code.
+
+<a href="<a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/blob/master/CODE.ino" target="_blank">CODE BASE</a>" target="_blank">CODE HERE</a>
+
 # Downloads
 
 You will need to download the Adafruit DRV2605 Library for this project to work. Given below is the link to do so directly:
