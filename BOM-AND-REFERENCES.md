@@ -20,6 +20,12 @@ Wires | Several | ~$4.95
 * [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [GitHub Help](https://help.github.com/articles/about-github-wikis/)
 
+### Citations
+
+[1]"Overview | Adafruit DRV2605 Haptic Controller Breakout | Adafruit Learning System", Learn.adafruit.com, 2016. [Online]. Available: https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview. [Accessed: 06- Mar- 2016].  
+
+
+
 ### [PREVIOUS: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
 
 ### [BACK TO HOME](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki)
