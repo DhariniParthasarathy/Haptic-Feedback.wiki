@@ -23,7 +23,10 @@ Wires | Several | ~$4.95
 ### Citations
 
 [1]"Overview | Adafruit DRV2605 Haptic Controller Breakout | Adafruit Learning System", Learn.adafruit.com, 2016. [Online]. Available: https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview. [Accessed: 06- Mar- 2016].  
-
+[2]"SIK Experiment Guide for Arduino - V3.2 - learn.sparkfun.com", Learn.sparkfun.com, 2016. [Online]. Available: https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-9-using-a-flex-sensor. [Accessed: 05- Mar- 2016].  
+[3]"Vibration Motor - ROB-08449 - SparkFun Electronics", Sparkfun.com, 2016. [Online]. Available: https://www.sparkfun.com/products/8449. [Accessed: 05- Mar- 2016].   
+[4]"Arduino - ArduinoBoardUno", Arduino.cc, 2016. [Online]. Available: https://www.arduino.cc/en/Main/ArduinoBoardUno. [Accessed: 05- Mar- 2016].   
+[5]"About GitHub Wikis - User Documentation", Help.github.com, 2016. [Online]. Available: https://help.github.com/articles/about-github-wikis/. [Accessed: 05- Mar- 2016].   
 
 
 ### [PREVIOUS: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)
