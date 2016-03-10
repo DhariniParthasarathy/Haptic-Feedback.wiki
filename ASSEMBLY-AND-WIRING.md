@@ -83,7 +83,11 @@ Given below are the steps to assemble and wire this circuit:
 
 # YOU’RE DONE!
 
-Check that all the connections are secure before moving on.
+Here is a fritzing schematic of the circuit. The DRV2605 is shown as an IC.
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2019%20Fritzing%20Schematic.png)
+
+Finally, check that all the connections are secure before moving on.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%209%20Final%20circuit%201.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2010%20Final%20ciruit%202.png) ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2011%20Final%20circuit%203.png)
 
