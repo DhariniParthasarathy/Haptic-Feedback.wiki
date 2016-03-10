@@ -59,7 +59,7 @@ Given below is the code used for this project:
 
 Here is a link to the code as well:
 
-[CODE](https://github.com/DhariniParthasarathy/Haptic-Feedback/blob/master/CODE.ino)
+<a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/blob/master/CODE.ino" target="_blank">CODE HERE</a>
 
 # Downloads
 
