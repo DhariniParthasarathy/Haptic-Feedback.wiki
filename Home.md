@@ -21,5 +21,5 @@ I chose to do this for my midterm so that I will be able to assemble the haptic 
 * [Materials and Description](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/MATERIALS-AND-DESCRIPTION)  
 * [Assembly and Wiring](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING)  
 * [Code and Downloads](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS)  
-* [Video Demonstration](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/VIDEO)  
+* [Video](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/VIDEO)  
 * [Bill Of Materials and References](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/BOM-AND-REFERENCES)
