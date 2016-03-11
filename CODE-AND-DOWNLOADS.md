@@ -21,7 +21,7 @@ To string multiple effects together, you would do the following:
 
     drv.setWaveform(0, 1);                  //Play Effect 1 first           
     drv.setWaveform(1, 2);                  //Play Effect 2 next
-    drv.setWaveform(2, 3);                  //Play Effect 3 Next
+    drv.setWaveform(2, 3);                  //Play Effect 3 next
 
 To end the effect, here is what you would do:
 
