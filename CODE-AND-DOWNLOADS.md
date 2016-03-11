@@ -29,7 +29,7 @@ To end the effect, here is what you would do:
 
 For the effect to play, you will also need to give the drv.go(); command after assigning the effects.
 
-Given below is the code used for this project:
+### Given below is the code used for this project:
 
     #include <Wire.h>
     #include "Adafruit_DRV2605.h"
