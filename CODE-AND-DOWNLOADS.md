@@ -1,5 +1,27 @@
 # Code
 
+There are a few specific commands you need to use this particular chip. First, you would have to include the 'Adafruit_DRV2605' library. In setup, you should include the following:
+
+    drv.begin();
+    drv.selectLibrary(1);
+    drv.setMode(DRV2605_MODE_INTTRIG);
+
+The main command in the library is the following. This is to set the effects in a particular waveform.
+
+    drv.setWaveform('Effect #', Effect);
+
+Here 'Effect #' tells you where in the string you are, whether it is the first effect in the string, or the seventh. The 'Effect' tells you which of the 117 effects you are using. To string multiple effects together, you would do the following:
+
+    drv.setWaveform(0, 1);                  //Play Effect 1 first           
+    drv.setWaveform(1, 2);                  //Play Effect 2 next
+    drv.setWaveform(2, 3);                  //Play Effect 3 Next
+
+To end the effect, here is what you would do:
+
+    drv.setWaveform(4, 0);                  //End waveform
+
+For the effect to play, you will also need to give the drv.go() command after assigning the effects.
+
 Given below is the code used for this project:
 
     #include <Wire.h>
