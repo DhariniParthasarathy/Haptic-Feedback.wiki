@@ -88,7 +88,7 @@ For the effect to play, you will also need to give the drv.go(); command after a
 
 Here is a link to the code as well:
 
-<a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/tree/master/Project-Code" target="_blank">CODE HERE</a>
+<a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/tree/master/Project-Code" target="_blank">PROJECT CODE</a>
 
 Also, the Code Base for this project is given below. 
 
