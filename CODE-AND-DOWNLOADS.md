@@ -1,6 +1,6 @@
 # Code
 
-There are a few specific commands you need to use this particular chip. First, you would have to include the libraries used
+There are a few specific commands you need to use this particular chip. First, you would have to include the libraries used:
 
     #include <Wire.h>
     #include "Adafruit_DRV2605.h"
@@ -27,7 +27,7 @@ To end the effect, here is what you would do:
 
     drv.setWaveform(4, 0);                  //End waveform
 
-For the effect to play, you will also need to give the drv.go() command after assigning the effects.
+For the effect to play, you will also need to give the drv.go(); command after assigning the effects.
 
 Given below is the code used for this project:
 
