@@ -35,6 +35,7 @@ This tiny motor is perfect for near-silent, but most importantly, haptic indicat
 
 The DRV2605L is a motor driver specifically designed to control haptic motors, such as vibration motors. This driver has the ability to have various effects when driving a vibrator motor. For example, ramping the vibration level up and down, 'click' effects, different buzzer levels, or even having the vibration follow a musical/audio input.  
 
+This chip is controlled over I2C - after initialization, a 'string' of multiple effects can be strung together in the chips memory and then triggered to actuate in a row. The built in effects are much much nicer than just 'on' and 'off' and will make your haptic project way nicer feeling. There are a total of **117 effects** you can pick from, and you can 'string' up to **7** of them in a row!
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2013%20DRV2605%202.png) | ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2014%20DRV%202605%203.png)
 |---|---|
